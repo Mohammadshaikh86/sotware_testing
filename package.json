@@ -1,0 +1,21 @@
+{
+  "name": "courier-shipment-tracking-sqa",
+  "version": "1.0.0",
+  "description": "Project 14: Courier Shipment Tracking — Selenium POM (6 scenarios + ExtentReports + Screenshots/Logging), Cypress (1 scenario), JMeter (3 load scenarios), Defect Report, Traceability Matrix, and Jenkins Pipeline.",
+  "private": true,
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test:cypress": "env -u ELECTRON_RUN_AS_NODE cypress run"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "cypress": "^13.17.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

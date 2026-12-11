@@ -1,0 +1,7 @@
+node_modules/
+selenium/target/
+jmeter/results/
+jmeter.log
+cypress/videos/
+cypress/screenshots/
+.DS_Store

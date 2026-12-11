@@ -1,0 +1,43 @@
+2026-12-10 18:30:34 [main] INFO  com.courier.sqa.base.BaseTest - === Starting Selenium POM Suite ===
+2026-12-10 18:30:40 [main] INFO  com.courier.sqa.base.BaseTest - Started test: testCreateShipmentAndGenerateTrackingId (baseUrl=http://localhost:3000, headless=false)
+2026-12-10 18:30:40 [main] INFO  com.courier.sqa.pages.TrackingPage - Opening Courier Shipment Tracking UI at http://localhost:3000
+2026-12-10 18:30:40 [main] INFO  com.courier.sqa.pages.TrackingPage - Creating shipment from Mumbai Hub to Pune Center (2.5 kg)
+2026-12-10 18:30:41 [main] INFO  com.courier.sqa.pages.TrackingPage - Generated tracking ID: TRK-20261210-29318D
+2026-12-10 18:30:41 [main] INFO  com.courier.sqa.base.BaseTest - PASSED: testCreateShipmentAndGenerateTrackingId
+2026-12-10 18:30:43 [main] INFO  com.courier.sqa.base.BaseTest - Started test: testCompleteShipmentLifecycleAndTimeline (baseUrl=http://localhost:3000, headless=false)
+2026-12-10 18:30:43 [main] INFO  com.courier.sqa.pages.TrackingPage - Opening Courier Shipment Tracking UI at http://localhost:3000
+2026-12-10 18:30:43 [main] INFO  com.courier.sqa.pages.TrackingPage - Creating shipment from Delhi Hub to Jaipur Center (4.0 kg)
+2026-12-10 18:30:44 [main] INFO  com.courier.sqa.pages.TrackingPage - Generated tracking ID: TRK-20261210-973E3C
+2026-12-10 18:30:44 [main] INFO  com.courier.sqa.pages.TrackingPage - Submitting event status=PICKED_UP for trackingId=TRK-20261210-973E3C
+2026-12-10 18:30:44 [main] INFO  com.courier.sqa.pages.TrackingPage - Submitting event status=IN_TRANSIT for trackingId=TRK-20261210-973E3C
+2026-12-10 18:30:44 [main] INFO  com.courier.sqa.pages.TrackingPage - Submitting event status=OUT_FOR_DELIVERY for trackingId=TRK-20261210-973E3C
+2026-12-10 18:30:45 [main] INFO  com.courier.sqa.pages.TrackingPage - Submitting event status=DELIVERED for trackingId=TRK-20261210-973E3C
+2026-12-10 18:30:46 [main] INFO  com.courier.sqa.pages.TrackingPage - Tracking parcel with ID: TRK-20261210-973E3C
+2026-12-10 18:30:46 [main] INFO  com.courier.sqa.base.BaseTest - PASSED: testCompleteShipmentLifecycleAndTimeline
+2026-12-10 18:30:48 [main] INFO  com.courier.sqa.base.BaseTest - Started test: testUnknownTrackingIdRejected (baseUrl=http://localhost:3000, headless=false)
+2026-12-10 18:30:48 [main] INFO  com.courier.sqa.pages.TrackingPage - Opening Courier Shipment Tracking UI at http://localhost:3000
+2026-12-10 18:30:48 [main] INFO  com.courier.sqa.pages.TrackingPage - Tracking parcel with ID: TRK-00000000-UNKNOWN
+2026-12-10 18:30:49 [main] INFO  com.courier.sqa.base.BaseTest - PASSED: testUnknownTrackingIdRejected
+2026-12-10 18:30:50 [main] INFO  com.courier.sqa.base.BaseTest - Started test: testDuplicateEventRejected (baseUrl=http://localhost:3000, headless=false)
+2026-12-10 18:30:50 [main] INFO  com.courier.sqa.pages.TrackingPage - Opening Courier Shipment Tracking UI at http://localhost:3000
+2026-12-10 18:30:50 [main] INFO  com.courier.sqa.pages.TrackingPage - Creating shipment from Chennai to Bengaluru (1.8 kg)
+2026-12-10 18:30:51 [main] INFO  com.courier.sqa.pages.TrackingPage - Generated tracking ID: TRK-20261210-79B113
+2026-12-10 18:30:51 [main] INFO  com.courier.sqa.pages.TrackingPage - Submitting event status=PICKED_UP for trackingId=TRK-20261210-79B113
+2026-12-10 18:30:51 [main] INFO  com.courier.sqa.pages.TrackingPage - Submitting event status=PICKED_UP for trackingId=TRK-20261210-79B113
+2026-12-10 18:30:51 [main] INFO  com.courier.sqa.base.BaseTest - PASSED: testDuplicateEventRejected
+2026-12-10 18:30:53 [main] INFO  com.courier.sqa.base.BaseTest - Started test: testOutOfOrderTransitionRejected (baseUrl=http://localhost:3000, headless=false)
+2026-12-10 18:30:53 [main] INFO  com.courier.sqa.pages.TrackingPage - Opening Courier Shipment Tracking UI at http://localhost:3000
+2026-12-10 18:30:53 [main] INFO  com.courier.sqa.pages.TrackingPage - Creating shipment from Hyderabad to Vizag (3.0 kg)
+2026-12-10 18:30:53 [main] INFO  com.courier.sqa.pages.TrackingPage - Generated tracking ID: TRK-20261210-53D891
+2026-12-10 18:30:53 [main] INFO  com.courier.sqa.pages.TrackingPage - Submitting event status=DELIVERED for trackingId=TRK-20261210-53D891
+2026-12-10 18:30:54 [main] INFO  com.courier.sqa.base.BaseTest - PASSED: testOutOfOrderTransitionRejected
+2026-12-10 18:30:55 [main] INFO  com.courier.sqa.base.BaseTest - Started test: testMissingDeliveryConfirmationRejected (baseUrl=http://localhost:3000, headless=false)
+2026-12-10 18:30:55 [main] INFO  com.courier.sqa.pages.TrackingPage - Opening Courier Shipment Tracking UI at http://localhost:3000
+2026-12-10 18:30:56 [main] INFO  com.courier.sqa.pages.TrackingPage - Creating shipment from Kolkata to Patna (2.2 kg)
+2026-12-10 18:30:56 [main] INFO  com.courier.sqa.pages.TrackingPage - Generated tracking ID: TRK-20261210-AA57B9
+2026-12-10 18:30:56 [main] INFO  com.courier.sqa.pages.TrackingPage - Submitting event status=PICKED_UP for trackingId=TRK-20261210-AA57B9
+2026-12-10 18:30:56 [main] INFO  com.courier.sqa.pages.TrackingPage - Submitting event status=IN_TRANSIT for trackingId=TRK-20261210-AA57B9
+2026-12-10 18:30:57 [main] INFO  com.courier.sqa.pages.TrackingPage - Submitting event status=OUT_FOR_DELIVERY for trackingId=TRK-20261210-AA57B9
+2026-12-10 18:30:57 [main] INFO  com.courier.sqa.pages.TrackingPage - Submitting event status=DELIVERED for trackingId=TRK-20261210-AA57B9
+2026-12-10 18:30:58 [main] INFO  com.courier.sqa.base.BaseTest - PASSED: testMissingDeliveryConfirmationRejected
+2026-12-10 18:30:58 [main] INFO  com.courier.sqa.base.BaseTest - === Flushed Extent Report to selenium/reports/extent-report.html ===
